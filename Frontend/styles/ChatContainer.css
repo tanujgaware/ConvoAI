@@ -1,0 +1,217 @@
+.messages {
+    overflow-y: auto;
+    height: 83vh;
+    width: 81.5vw;
+    position: fixed;
+    left: 280px;
+    padding: 1rem;
+}
+
+.onechat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.prompt,
+.response {
+    display: flex;
+    width: 100%;
+}
+
+.prompt {
+    justify-content: flex-end;
+    position: relative;
+}
+.textDiv{
+    display: flex;
+    justify-content: flex-end;
+}
+.textDiv>div{
+    width: 40%;
+}
+.textDiv>div>textarea{
+    text-align: center;
+}
+
+.edit {
+    position: absolute;
+    margin-bottom: 5px;
+    bottom: -1rem;
+    right: 25px;
+    cursor: pointer;
+}
+.copy{
+    position: absolute;
+    margin-bottom: 5px;
+    bottom: -1rem;
+    right: 10px;
+    cursor: pointer;
+}
+.prompt:hover .edit {
+    display: inline-block !important;
+    color: #555;
+}
+.prompt:hover .copy{
+    display: inline-block !important;
+}
+.promptText {
+    background-color: #f0f0f0;
+    border: 1px solid black;
+    border-radius: 8px 2px 8px 8px;
+    padding: 0.75rem 1rem;
+    max-width: 60%;
+    word-wrap: break-word;
+    margin-bottom: 5px;
+}
+
+.response {
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+}
+
+.responsetext {
+    background-color: #f0f0f0;
+    border: 1px solid black;
+    border-radius: 2px 8px 8px;
+    padding: 0.75rem 1rem;
+    max-width: 60%;
+    word-wrap: break-word;
+}
+
+.inputForm {
+    position: fixed;
+    bottom: 0;
+    left: 280px;
+    width: 81.5vw;
+    background-color: whitesmoke;
+    z-index: 2;
+}
+
+.inputContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+input {
+    text-align: center;
+}
+
+.submit-btn {
+    padding: 0.5rem 0.75rem;
+    color: whitesmoke;
+    background-color: black;
+    border-radius: 5px;
+}
+
+.responseP {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 2px 0;
+    overflow-wrap: break-word;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-x: hidden;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin: 4px 0;
+    word-break: break-word;
+}
+
+code {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+
+
+@media(max-width:1500px) {
+    .messages {
+        width: 82.5vw;
+        left: 240px;
+    }
+
+    .inputForm {
+        left: 240px;
+    }
+}
+
+@media(max-width:1300px) {
+    .messages {
+        left: 230px;
+    }
+}
+
+@media(max-width:1200px) {
+    .messages {
+        left: 210px;
+    }
+
+    .inputForm {
+        left: 210px;
+    }
+}
+
+@media(max-width:1150px) {
+    .messages {
+        left: 195px;
+    }
+
+    .promptText,
+    .responsetext {
+        font-size: 0.9rem;
+    }
+}
+
+@media(max-width:1024px) {
+    body {
+        position: relative;
+    }
+
+    .inputForm {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: whitesmoke;
+    }
+
+    .mycontainer {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        overflow: hidden;
+        /* prevent body scroll */
+        position: relative;
+        top: 0;
+    }
+
+    .messages {
+        position: relative;
+        left: 0;
+        width: 100%;
+        top: 0;
+        overflow-y: auto;
+        padding: 1rem;
+        z-index: 1;
+    }
+
+    .promptText,
+    .responsetext {
+        max-width: 90%;
+        font-size: 0.9rem;
+    }
+
+    .inputContainer {
+        flex-direction: row;
+    }
+
+}
